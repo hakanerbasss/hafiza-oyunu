@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafıza Oyunu 🧠</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🧠 Hafıza Oyunu</h1>
+        <div class="game-info">
+            <div class="info-item">
+                <span>⏱️ Süre:</span>
+                <span id="timer">00:00</span>
+            </div>
+            <div class="info-item">
+                <span>🎯 Hamle:</span>
+                <span id="moves">0</span>
+            </div>
+            <div class="info-item">
+                <span>🏆 Skor:</span>
+                <span id="score">0</span>
+            </div>
+        </div>
+        <div class="game-grid" id="gameGrid"></div>
+        <div class="controls">
+            <button onclick="startGame()" class="btn">🔄 Yeni Oyun</button>
+            <select id="difficulty" onchange="startGame()" class="btn">
+                <option value="easy">😊 Kolay (4x3)</option>
+                <option value="medium" selected>😐 Orta (4x4)</option>
+                <option value="hard">😈 Zor (6x4)</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Kazanma Modal -->
+    <div id="winModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>🎉 Tebrikler! 🎉</h2>
+            <p id="winMessage"></p>
+            <button onclick="startGame()" class="btn">🔄 Tekrar Oyna</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
